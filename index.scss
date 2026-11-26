@@ -1,0 +1,50 @@
+$bg: #fef3c7;
+$card: #ffffff;
+$accent: #f59e0b;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $bg;
+  font-family: Georgia, serif;
+}
+
+.quote-box {
+  background: $card;
+  padding: 30px;
+  border-radius: 14px;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+
+  #quote {
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+
+  #author {
+    color: $accent;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  button {
+    background: $accent;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+}
